@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: crisisconnect-backend
+    env: node
+    rootDir: WebBackend
+    buildCommand: npm install
+    startCommand: npm start
+    plan: free
+    envVars:
+      - key: FRONTEND_ORIGIN
+        value: https://crisisconnect-yasha-20260301.netlify.app
+      - key: PUBLIC_BASE_URL
+        sync: false
+      - key: ENABLE_TCP_BRIDGE
+        value: "false"
